@@ -993,20 +993,6 @@
         "end": "20261216T164500",
         "location": ""
       }
-    },
-    {
-      "id": "kw51-6-20261217T140000-1",
-      "course": "6",
-      "uid": "sk34-6-20261217T140000-kw51@dienstplanportal",
-      "date": "20261217",
-      "type": "added",
-      "changedAt": "2026-12-15T08:31:00Z",
-      "after": {
-        "summary": "Pause",
-        "start": "20261217T140000",
-        "end": "20261217T141500",
-        "location": ""
-      }
     }
   ]
 }
