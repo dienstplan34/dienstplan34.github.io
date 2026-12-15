@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:31:00Z",
+  "updatedAt": "2026-12-15T11:13:00Z",
   "changes": [
     {
       "id": "kw51-1-20261216T160000-0",
@@ -991,6 +991,186 @@
         "summary": "sonstDA",
         "start": "20261216T160000",
         "end": "20261216T164500",
+        "location": ""
+      }
+    },
+    {
+      "id": "kw51-v5-1-20261217T080000",
+      "course": "1",
+      "uid": "sk34-1-20261217-08:00@dienstplanportal",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M1 SVR",
+        "start": "20261217T080000",
+        "end": "20261217T093000",
+        "location": "L-011"
+      },
+      "after": {
+        "summary": "M1 DR",
+        "start": "20261217T080000",
+        "end": "20261217T093000",
+        "location": "L-011"
+      }
+    },
+    {
+      "id": "kw51-v5-3-20261217T114500",
+      "course": "3",
+      "uid": "sk34-3-20261217-11:45@dienstplanportal",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M5 BL",
+        "start": "20261217T114500",
+        "end": "20261217T131500",
+        "location": "L-013"
+      },
+      "after": {
+        "summary": "M4 VÜ T",
+        "start": "20261217T114500",
+        "end": "20261217T131500",
+        "location": "L-013"
+      }
+    },
+    {
+      "id": "kw51-v5-3-20261217T141500",
+      "course": "3",
+      "uid": "sk34-3-20261217-14:15@dienstplanportal",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M4 VÜ T",
+        "start": "20261217T141500",
+        "end": "20261217T154500",
+        "location": "L-013"
+      },
+      "after": {
+        "summary": "Selbststudium",
+        "start": "20261217T141500",
+        "end": "20261217T154500",
+        "location": ""
+      }
+    },
+    {
+      "id": "kw51-v5-4-20261217T080000",
+      "course": "4",
+      "uid": "sk34-4-20261217-0800-5380752ddad9@dienstplan",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M4 VUA T",
+        "start": "20261217T080000",
+        "end": "20261217T084500",
+        "location": "L-016"
+      },
+      "after": {
+        "summary": "M4 VÜ T",
+        "start": "20261217T080000",
+        "end": "20261217T084500",
+        "location": "L-016"
+      }
+    },
+    {
+      "id": "kw51-v5-4-20261217T084500",
+      "course": "4",
+      "uid": "sk34-4-20261217-0845-371709b2c3aa@dienstplan",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M4 VUA T",
+        "start": "20261217T084500",
+        "end": "20261217T093000",
+        "location": "L-016"
+      },
+      "after": {
+        "summary": "M4 VÜ T",
+        "start": "20261217T084500",
+        "end": "20261217T093000",
+        "location": "L-016"
+      }
+    },
+    {
+      "id": "kw51-v5-4-20261217T114500",
+      "course": "4",
+      "uid": "sk34-4-20261217-1145-57d8c73bbcb6@dienstplan",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M4 VÜ T",
+        "start": "20261217T114500",
+        "end": "20261217T123000",
+        "location": "L-016"
+      },
+      "after": {
+        "summary": "M4 VUA T",
+        "start": "20261217T114500",
+        "end": "20261217T123000",
+        "location": "L-016"
+      }
+    },
+    {
+      "id": "kw51-v5-4-20261217T131500",
+      "course": "4",
+      "uid": "sk34-4-20261217-1315-6832e7119280@dienstplan",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M4 VÜ T",
+        "start": "20261217T131500",
+        "end": "20261217T140000",
+        "location": "L-016"
+      },
+      "after": {
+        "summary": "M4 VUA T",
+        "start": "20261217T131500",
+        "end": "20261217T140000",
+        "location": "L-016"
+      }
+    },
+    {
+      "id": "kw51-v5-5-20261217T080000",
+      "course": "5",
+      "uid": "sk34-5-20261217-08:00@dienstplanportal",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M5 BL",
+        "start": "20261217T080000",
+        "end": "20261217T093000",
+        "location": "L-006"
+      },
+      "after": {
+        "summary": "M2 PVR",
+        "start": "20261217T080000",
+        "end": "20261217T093000",
+        "location": "L-006"
+      }
+    },
+    {
+      "id": "kw51-v5-5-20261217T141500",
+      "course": "5",
+      "uid": "sk34-5-20261217-14:15@dienstplanportal",
+      "date": "2026-12-17",
+      "type": "subject",
+      "changedAt": "2026-12-15T11:13:00Z",
+      "before": {
+        "summary": "M2 PVR",
+        "start": "20261217T141500",
+        "end": "20261217T154500",
+        "location": "L-006"
+      },
+      "after": {
+        "summary": "Selbststudium",
+        "start": "20261217T141500",
+        "end": "20261217T154500",
         "location": ""
       }
     }
